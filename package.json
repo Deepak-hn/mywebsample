@@ -1,0 +1,17 @@
+{
+  "name": "shoeverse-mern-3d",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "install-all": "npm install --prefix server && npm install --prefix shoeverse-react",
+    "client": "npm run dev --prefix shoeverse-react",
+    "server": "npm run dev --prefix server",
+    "build": "npm run build --prefix shoeverse-react",
+    "start": "npm start --prefix server"
+  },
+  "description": "npm install\r npm run dev",
+  "main": "index.js",
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
