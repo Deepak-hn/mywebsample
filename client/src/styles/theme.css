@@ -1,0 +1,13 @@
+:root {
+  --bg: #0b0b0f;
+  --surface: rgba(255, 255, 255, 0.06);
+  --surface-2: rgba(255, 255, 255, 0.1);
+  --text: #f6f0e8;
+  --muted: #baafa4;
+  --line: rgba(255, 255, 255, 0.1);
+  --hero-1: #641d19;
+  --hero-2: #ce5927;
+  --hero-3: #f0bf8d;
+  --radius: 24px;
+  --shadow: 0 22px 60px rgba(0, 0, 0, 0.35);
+}
